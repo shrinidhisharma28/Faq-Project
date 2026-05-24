@@ -1,0 +1,759 @@
+[
+  {
+    "id": 1,
+    "category": "About the Internship",
+    "question": "What is the Vicharanashala internship?",
+    "answer": "A two-month internship run by Vicharanashala, a research lab at IIT Ropar. Interns work on real open-source projects under mentors after a short training phase tailored to their existing knowledge."
+  },
+  {
+    "id": 2,
+    "category": "About the Internship",
+    "question": "What is VINS?",
+    "answer": "VINS is the Vicharanashala Internship — an online programme open to candidates who clear the interview. Interns contribute to real open-source projects under mentorship."
+  },
+  {
+    "id": 3,
+    "category": "About the Internship",
+    "question": "What are the phases of VINS, and what do the badges mean?",
+    "answer": "VINS has four phases: Bronze (training phase), Silver (main open-source contribution phase), Gold (recognition for meaningful contributions), and Platinum (invitation to revisit the lab with travel support)."
+  },
+  {
+    "id": 4,
+    "category": "About the Internship",
+    "question": "Who is the internship for? Are alumni eligible?",
+    "answer": "The internship is for currently enrolled undergraduate, postgraduate, and doctoral students. Alumni who are not currently enrolled in any programme are not eligible."
+  },
+  {
+    "id": 5,
+    "category": "About the Internship",
+    "question": "Is this the same as IIT Ropar's official Summer Research Internship?",
+    "answer": "No. Summership 2026 is a VLED Lab initiative. The certificate is issued by the Vicharanashala Lab for Education Design and not centrally by IIT Ropar."
+  },
+  {
+    "id": 6,
+    "category": "About the Internship",
+    "question": "I have to attend my class tomorrow/today/some day. Can I take leave?",
+    "answer": "Leave is not permitted. Candidates attending classes or exams during the internship may be relieved from the programme and asked to join a later batch."
+  },
+  {
+    "id": 7,
+    "category": "Timing and Dates",
+    "question": "When can I start?",
+    "answer": "You may start any time in 2026, but your internship must finish on or before 31 December 2026."
+  },
+  {
+    "id": 8,
+    "category": "Timing and Dates",
+    "question": "How long is the internship?",
+    "answer": "The internship lasts two months from the chosen start date, with an optional one-month grace period."
+  },
+  {
+    "id": 9,
+    "category": "Timing and Dates",
+    "question": "Can I start in July, August, or later if I have exams now?",
+    "answer": "Yes. Candidates may start later in the year if exams or unavoidable commitments prevent an earlier start."
+  },
+  {
+    "id": 10,
+    "category": "Timing and Dates",
+    "question": "Can I start with the cohort and take a relaxation during my exam window?",
+    "answer": "The internship expects full commitment. Relaxations are generally discouraged due to the rigorous structure of the programme."
+  },
+  {
+    "id": 11,
+    "category": "Timing and Dates",
+    "question": "Can I take leave or get an exemption during the internship for an exam scheduled in June?",
+    "answer": "The internship is full-time and does not generally permit leave during the internship period."
+  },
+  {
+    "id": 12,
+    "category": "Timing and Dates",
+    "question": "Are orientation session recordings shared with interns, and can project or group assignments be changed after watching them?",
+    "answer": "Orientation recordings and assignment changes depend on programme administration decisions and are handled on a case-by-case basis."
+  },
+  {
+    "id": 13,
+    "category": "NOC",
+    "question": "What dates do I put on the NOC?",
+    "answer": "The NOC should reflect your chosen internship start date and the expected completion date within the allowed internship duration."
+  },
+  {
+    "id": 14,
+    "category": "NOC",
+    "question": "Who can sign the NOC?",
+    "answer": "An authorised signatory such as the HOD, Acting HOD, Principal, Dean, Director, or Training and Placement Officer may sign the NOC."
+  },
+  {
+    "id": 15,
+    "category": "NOC",
+    "question": "When do I submit the NOC? Is the deadline hard?",
+    "answer": "There is no strict deadline, but candidates are encouraged to submit the NOC early to join the main summer cohort."
+  },
+  {
+    "id": 16,
+    "category": "NOC",
+    "question": "What format should I use? Do I need to design it myself?",
+    "answer": "No. A printable NOC format is provided on the dashboard after results are released."
+  },
+  {
+    "id": 17,
+    "category": "NOC",
+    "question": "What if my college or Program Chair gives me an NOC in their own format?",
+    "answer": "College-issued NOC formats are acceptable if they include the signatory's handwritten signature, official email address, student's full name, and student's signature."
+  },
+  {
+    "id": 18,
+    "category": "NOC",
+    "question": "Does it need to be signed by hand?",
+    "answer": "Yes. The authorised signatory's handwritten signature and institutional seal are required."
+  },
+  {
+    "id": 19,
+    "category": "NOC",
+    "question": "Can my HOD email the NOC instead of signing a printout?",
+    "answer": "Yes. The HOD may forward the text NOC from their official institutional email address as an alternative to a physical signature."
+  },
+  {
+    "id": 20,
+    "category": "NOC",
+    "question": "How do I download and upload the NOC?",
+    "answer": "Candidates can download and upload the NOC directly through their dashboard on samagama.in."
+  },
+{
+  "id": 21,
+  "category": "NOC",
+  "question": "What if my NOC is not formally verified?",
+  "answer": "NOC verification may take from one hour to one working day. Candidates may receive a tentative offer letter while verification is pending."
+},
+{
+  "id": 22,
+  "category": "NOC",
+  "question": "My online course provider will not issue an NOC. What should I do?",
+  "answer": "Candidates enrolled only in online courses without a recognised full-time degree programme are not eligible for the internship."
+},
+{
+  "id": 23,
+  "category": "NOC",
+  "question": "My HOD wants written confirmation before signing the NOC. What should I show them?",
+  "answer": "Candidates may upload a self-declaration to receive a tentative offer letter which can be shown to the HOD as official confirmation."
+},
+{
+  "id": 24,
+  "category": "NOC",
+  "question": "Can Prof. Sudarshan Iyengar or a faculty member from IIT Ropar sign my NOC?",
+  "answer": "No. The NOC must be signed by an authorised signatory from the institution where the student is enrolled."
+},
+{
+  "id": 25,
+  "category": "Selection and Offer Letter",
+  "question": "How do I know I am selected?",
+  "answer": "If the yellow VINS result panel is visible on your samagama.in dashboard, you are selected."
+},
+{
+  "id": 26,
+  "category": "Selection and Offer Letter",
+  "question": "How do I opt into VINS?",
+  "answer": "Candidates must inform Yaksha in chat that they wish to take up the online internship without stipend."
+},
+{
+  "id": 27,
+  "category": "Selection and Offer Letter",
+  "question": "When do I get the offer letter?",
+  "answer": "The formal offer letter is issued after NOC verification and internship date confirmation."
+},
+{
+  "id": 28,
+  "category": "Selection and Offer Letter",
+  "question": "Will I get a certificate?",
+  "answer": "Yes. Candidates who successfully complete the internship receive a certificate from Vicharanashala, IIT Ropar."
+},
+{
+  "id": 29,
+  "category": "Selection and Offer Letter",
+  "question": "How do I confirm my internship dates?",
+  "answer": "Candidates can confirm and edit internship dates using the dashboard on samagama.in."
+},
+{
+  "id": 30,
+  "category": "Selection and Offer Letter",
+  "question": "I am an AI minor or major student from IIT Ropar. Do I need an NOC?",
+  "answer": "Students enrolled only in certification programmes must separately clarify eligibility. The internship is primarily intended for students enrolled in recognised UG or PG programmes."
+},
+{
+  "id": 31,
+  "category": "Selection and Offer Letter",
+  "question": "How do I accept the offer letter?",
+  "answer": "Candidates must reply to the offer-letter email using the exact acceptance format provided in the letter."
+},
+{
+  "id": 32,
+  "category": "Selection and Offer Letter",
+  "question": "What if I reply without using the exact acceptance format printed in the letter?",
+  "answer": "The offer may be withdrawn immediately if the acceptance format is not followed correctly."
+},
+{
+  "id": 33,
+  "category": "Selection and Offer Letter",
+  "question": "I received a withdrawal email because I did not accept the offer correctly. Can it be reversed?",
+  "answer": "Candidates may appeal by sending a fresh email with the exact required subject line and explanation."
+},
+{
+  "id": 34,
+  "category": "Selection and Offer Letter",
+  "question": "What happens after I send my acceptance? My dashboard does not update.",
+  "answer": "Acceptance emails are processed manually. The dashboard does not track acceptance replies."
+},
+{
+  "id": 35,
+  "category": "Selection and Offer Letter",
+  "question": "Can I change my internship dates?",
+  "answer": "Internship dates may be changed before the offer letter is issued, but not afterwards."
+},
+{
+  "id": 36,
+  "category": "Selection and Offer Letter",
+  "question": "When and how do I get the Zoom link for the kickoff meeting?",
+  "answer": "Kickoff meeting links are shared through email and Yaksha chat on samagama.in."
+},
+{
+  "id": 37,
+  "category": "Selection and Offer Letter",
+  "question": "My NOC is not ready but my start date is approaching. What should I do?",
+  "answer": "Candidates may upload a self-declaration to receive a tentative offer letter while waiting for NOC verification."
+},
+{
+  "id": 38,
+  "category": "Selection and Offer Letter",
+  "question": "When does my internship actually begin? Will I receive a notification on the day?",
+  "answer": "The internship begins on the confirmed start date. No separate notification is sent on the day."
+},
+{
+  "id": 39,
+  "category": "Selection and Offer Letter",
+  "question": "Can I switch from VINS (online) to VISE (offline) after being selected?",
+  "answer": "No. Internship tracks are finalised during the interview stage and cannot be switched later."
+},
+{
+  "id": 40,
+  "category": "Selection and Offer Letter",
+  "question": "Can I change my internship dates after the offer letter?",
+  "answer": "No. Internship dates become final once the offer letter is issued."
+},
+{
+  "id": 41,
+  "category": "Selection and Offer Letter",
+  "question": "How do I get the link for the daily Zoom standups? Are they mandatory?",
+  "answer": "Daily Zoom standup links are shared through official communication channels. Attendance requirements depend on programme instructions."
+},
+{
+  "id": 42,
+  "category": "Work and Mentorship",
+  "question": "What will I work on?",
+  "answer": "Interns work on real open-source projects related to AI/ML, web development, NLP, computer vision, agriculture-tech, education-tech, and infrastructure."
+},
+{
+  "id": 43,
+  "category": "Work and Mentorship",
+  "question": "How many hours per day?",
+  "answer": "Interns should plan for approximately 6 to 10 hours of work daily during the internship."
+},
+{
+  "id": 44,
+  "category": "Work and Mentorship",
+  "question": "Who is my mentor?",
+  "answer": "Mentorship is provided by the research and engineering team of the lab. Mentor assignments depend on project allocation."
+},
+{
+  "id": 45,
+  "category": "Work and Mentorship",
+  "question": "Is there a stipend?",
+  "answer": "No. The internship is unpaid, although exceptional performers may receive discretionary recognition."
+},
+{
+  "id": 46,
+  "category": "Work and Mentorship",
+  "question": "Do I need my own laptop? Should I preload any software?",
+  "answer": "Yes. Interns need a personal laptop. Linux or macOS is preferred, though Windows users may use WSL or SSH-compatible tools."
+},
+{
+  "id": 47,
+  "category": "Work and Mentorship",
+  "question": "I am using a different email on GitHub, Zoom, or the learning platform. Is that okay?",
+  "answer": "No. The same registered email should be used across all platforms to avoid tracking and verification issues."
+},
+{
+  "id": 48,
+  "category": "Work and Mentorship",
+  "question": "Why has my mentor not been assigned yet or contacted me on day one?",
+  "answer": "Mentors are assigned later in the internship after the Bronze coursework phase is completed."
+},
+{
+  "id": 49,
+  "category": "Communication",
+  "question": "What are the official communication channels?",
+  "answer": "Official communication happens through samagama.in announcements, Yaksha chat, discussion forums, and email as a last resort."
+},
+{
+  "id": 50,
+  "category": "Interviews",
+  "question": "My interview is not marked as complete on the dashboard. What should I do?",
+  "answer": "This may be a data-sync issue. Candidates should wait briefly or contact support if the issue persists."
+},
+{
+  "id": 51,
+  "category": "Certificate",
+  "question": "Does Vicharanashala send a grade report or evaluation to my university?",
+  "answer": "No. Candidates receive a completion certificate, but formal grade reports are not sent to universities."
+},
+{
+  "id": 52,
+  "category": "Certificate",
+  "question": "Does the internship certificate specify whether it was completed online or offline?",
+  "answer": "No. The certificate does not mention whether the internship was online or offline."
+},
+{
+  "id": 53,
+  "category": "Certificate",
+  "question": "Will the completion certificate be a physical hardcopy or an e-certificate?",
+  "answer": "The certificate is issued as a digitally signed e-certificate."
+},
+{
+  "id": 54,
+  "category": "Certificate",
+  "question": "Is there a WhatsApp group for candidates during the internship?",
+  "answer": "No. WhatsApp groups are not officially supported."
+},
+{
+  "id": 55,
+  "category": "Rosetta Journal",
+  "question": "What is Rosetta?",
+  "answer": "Rosetta is a 65-day internship journal maintained by interns throughout the programme."
+},
+{
+  "id": 56,
+  "category": "Rosetta Journal",
+  "question": "Why does Rosetta exist? Is it just busywork?",
+  "answer": "Rosetta helps interns reflect on their learning experience and helps the programme understand intern experiences qualitatively."
+},
+{
+  "id": 57,
+  "category": "Rosetta Journal",
+  "question": "What is a thinking routine?",
+  "answer": "Thinking routines are structured reflection formats used in Rosetta journal entries."
+},
+{
+  "id": 58,
+  "category": "Rosetta Journal",
+  "question": "How do I get my Rosetta journal?",
+  "answer": "Rosetta is shared as a Google Docs template link during orientation."
+},
+{
+  "id": 59,
+  "category": "Rosetta Journal",
+  "question": "How do I use Rosetta day to day?",
+  "answer": "Interns open the daily entry, fill in the date, respond to prompts, and maintain consistent reflections."
+},
+{
+  "id": 60,
+  "category": "Rosetta Journal",
+  "question": "How long should each Rosetta entry be?",
+  "answer": "There is no strict word limit. Honest and specific reflections are encouraged."
+},
+{
+  "id": 61,
+  "category": "Rosetta Journal",
+  "question": "What is the one rule for Rosetta?",
+  "answer": "The one rule is to write honestly and truthfully in your own voice."
+},
+{
+  "id": 62,
+  "category": "Rosetta Journal",
+  "question": "Can I use ChatGPT or AI tools to write Rosetta entries?",
+  "answer": "No. AI-generated entries are not accepted as valid Rosetta submissions."
+},
+{
+  "id": 63,
+  "category": "Rosetta Journal",
+  "question": "What if I miss a day in Rosetta?",
+  "answer": "Candidates should fill in missed entries honestly as soon as possible instead of leaving them blank."
+},
+{
+  "id": 64,
+  "category": "Rosetta Journal",
+  "question": "Will anyone read my journal during the internship?",
+  "answer": "No. Rosetta journals are only reviewed after submission at the end of the internship."
+},
+{
+  "id": 65,
+  "category": "Rosetta Journal",
+  "question": "Can the prompts change during the internship?",
+  "answer": "Yes. Prompts may occasionally change depending on programme requirements and announcements."
+},
+{
+  "id": 66,
+  "category": "Rosetta Journal",
+  "question": "How do I submit Rosetta at the end?",
+  "answer": "Candidates share their completed Google Doc with the programme coordinator using viewer access."
+},
+{
+  "id": 67,
+  "category": "Rosetta Journal",
+  "question": "I have a question about Rosetta not answered here. What should I do?",
+  "answer": "Candidates should first ask Yaksha and escalate further if needed."
+},
+{
+  "id": 68,
+  "category": "Rosetta Journal",
+  "question": "My college requires written confirmation that the internship is self-paced and will not clash with classes. What can I share?",
+  "answer": "The internship is not self-paced and is considered rigorous and time-demanding."
+},
+{
+  "id": 69,
+  "category": "Phase 1 Coursework",
+  "question": "I previously interned with VLED. Am I exempt from coursework?",
+  "answer": "Returning interns who completed MERN coursework are exempt from repeating it, but AI Fundamentals remains mandatory."
+},
+{
+  "id": 70,
+  "category": "Phase 1 Coursework",
+  "question": "How do I register for the AI Fundamentals course on Vibe?",
+  "answer": "Candidates must follow the registration link shared in announcements and sign up using the registered email."
+},
+{
+  "id": 71,
+  "category": "Phase 1 Coursework",
+  "question": "I registered on Vibe with a different email than Samagama. Is that okay?",
+  "answer": "Candidates should ideally use the same email across platforms or notify Yaksha about the alternate Gmail address."
+},
+{
+  "id": 72,
+  "category": "Phase 1 Coursework",
+  "question": "Are live sessions mandatory if I am on the viva route?",
+  "answer": "Yes. Live sessions are mandatory for all interns regardless of their coursework exemption status."
+},
+{
+  "id": 73,
+  "category": "Phase 1 Coursework",
+  "question": "Where do I find the daily live-session schedule?",
+  "answer": "Schedules are posted in the Announcements section on samagama.in."
+},
+{
+  "id": 74,
+  "category": "Yaksha Chat",
+  "question": "I am unable to type in Yaksha chat after clicking Interact with Yaksha. What should I do?",
+  "answer": "Candidates should click the Chat with Yaksha button at the top of the interface to activate the chat properly."
+},
+{
+  "id": 75,
+  "category": "ViBe Platform",
+  "question": "How do I log in to ViBe?",
+  "answer": "Candidates must sign up and log in as students using their registered email ID on the ViBe platform."
+},
+{
+  "id": 76,
+  "category": "ViBe Platform",
+  "question": "I accepted the invite but it shows No course enrolled. What should I do?",
+  "answer": "Candidates should verify email usage, allow cookies, refresh sessions, and troubleshoot DNS settings if necessary."
+},
+{
+  "id": 77,
+  "category": "ViBe Platform",
+  "question": "Why are videos stuck or repeating?",
+  "answer": "Videos may restart due to monitoring conditions such as missing camera permissions, background noise, poor lighting, or switching tabs."
+},
+{
+  "id": 78,
+  "category": "ViBe Platform",
+  "question": "Can I use a mobile or tablet?",
+  "answer": "No. ViBe supports only desktop and laptop devices."
+},
+{
+  "id": 79,
+  "category": "ViBe Platform",
+  "question": "I am experiencing video issues on ViBe. How do I troubleshoot?",
+  "answer": "Candidates should refresh the page, clear cache, switch browsers, and contact Yaksha if issues persist."
+},
+{
+  "id": 80,
+  "category": "ViBe Platform",
+  "question": "I completed all videos and quizzes but progress still shows less than 100 percent. What should I do?",
+  "answer": "Candidates should verify that all items are completed and retry any missed content if necessary."
+},
+{
+  "id": 81,
+  "category": "ViBe Platform",
+  "question": "I am unhappy with the ViBe platform or evaluation system. Can I request an exception?",
+  "answer": "Candidates may take a rigorous proctored examination route instead of the normal workflow."
+},
+{
+  "id": 82,
+  "category": "ViBe Platform",
+  "question": "Is the ViBe consent form compulsory?",
+  "answer": "Yes. Camera and microphone access are mandatory for participation on the platform."
+},
+{
+  "id": 83,
+  "category": "ViBe Platform",
+  "question": "What are penalty scores on ViBe?",
+  "answer": "Penalty scores are generated when anomalies are detected during learning activities and may require rewatching lessons or retaking quizzes."
+},
+{
+  "id": 84,
+  "category": "ViBe Platform",
+  "question": "When should I use the Flag option on ViBe?",
+  "answer": "The Flag feature should be used only for course-content issues such as problematic videos or quiz questions."
+},
+{
+  "id": 85,
+  "category": "ViBe Platform",
+  "question": "What is Linear Progression on ViBe?",
+  "answer": "Linear progression requires learners to complete lessons and quizzes sequentially without skipping ahead."
+},
+{
+  "id": 86,
+  "category": "ViBe Platform",
+  "question": "Can I use the left navigation panel to jump ahead to later lessons?",
+  "answer": "No. Lessons unlock sequentially and cannot be skipped."
+},
+{
+  "id": 87,
+  "category": "ViBe Platform",
+  "question": "I am seeing a red Access Restricted banner. Is this a bug?",
+  "answer": "No. The banner appears when earlier required lessons or quizzes have not been completed."
+},
+{
+  "id": 88,
+  "category": "ViBe Platform",
+  "question": "How do I resolve the Access Restricted error?",
+  "answer": "Candidates should complete all unfinished earlier lessons and refresh the page."
+},
+{
+  "id": 89,
+  "category": "ViBe Platform",
+  "question": "Why does ViBe sometimes make me re-watch a clip after a quiz?",
+  "answer": "If quiz responses are not correctly registered, the platform may replay the clip to reinforce learning."
+},
+{
+  "id": 90,
+  "category": "ViBe Platform",
+  "question": "What kinds of quiz questions appear on ViBe?",
+  "answer": "ViBe quizzes may include MCQs, multiple-select questions, numeric answer questions, and true-or-false questions."
+},
+{
+  "id": 91,
+  "category": "ViBe Platform",
+  "question": "Are the same proctoring rules applied to every course on ViBe?",
+  "answer": "No. Proctoring settings are configurable and depend on the specific course and instructor requirements."
+},
+{
+  "id": 92,
+  "category": "ViBe Platform",
+  "question": "What does the quiet helper on ViBe actually do?",
+  "answer": "The helper checks for face visibility, lighting, noise levels, single-user presence, and screen attention during lessons."
+},
+{
+  "id": 93,
+  "category": "ViBe Platform",
+  "question": "Does ViBe record long videos of me while I am learning?",
+  "answer": "No. ViBe performs real-time checks but does not continuously store long video recordings."
+},
+{
+  "id": 94,
+  "category": "ViBe Platform",
+  "question": "What is the most common avoidable mistake learners make on ViBe?",
+  "answer": "Sitting with a bright light source behind them, causing the camera to see only a silhouette."
+},
+{
+  "id": 95,
+  "category": "ViBe Platform",
+  "question": "Why does the lesson keep pausing or restarting even when I am paying attention?",
+  "answer": "This may happen due to low lighting, background voices, switching tabs, or camera and microphone permission issues."
+},
+{
+  "id": 96,
+  "category": "ViBe Platform",
+  "question": "Can I read quiz questions aloud or mutter to myself while watching?",
+  "answer": "It is discouraged because background voice detection may treat it as an anomaly."
+},
+{
+  "id": 97,
+  "category": "ViBe Platform",
+  "question": "Can I study with a friend on camera since we are learning together?",
+  "answer": "In most courses only one learner should appear in the camera frame unless explicitly permitted."
+},
+{
+  "id": 98,
+  "category": "ViBe Platform",
+  "question": "Will I lose my progress if I clear my browser or reinstall it?",
+  "answer": "No. Progress is stored on the server and linked to the registered email account."
+},
+{
+  "id": 99,
+  "category": "ViBe Platform",
+  "question": "Is there a recommended daily learning rhythm on ViBe?",
+  "answer": "Yes. Small and consistent daily sessions are recommended instead of long irregular sessions."
+},
+{
+  "id": 100,
+  "category": "ViBe Platform",
+  "question": "What should my study corner look like before starting a ViBe session?",
+  "answer": "The study area should have proper front lighting, a quiet environment, and only the learner visible in the camera frame."
+},
+{
+  "id": 101,
+  "category": "Team Formation",
+  "question": "Is team formation compulsory?",
+  "answer": "Yes. All Phase 2 and Phase 3 projects require team participation."
+},
+{
+  "id": 102,
+  "category": "Team Formation",
+  "question": "What is the required team size?",
+  "answer": "Each team must contain exactly four members."
+},
+{
+  "id": 103,
+  "category": "Team Formation",
+  "question": "How are teams formed?",
+  "answer": "Earlier cohorts formed teams through activities, while later cohorts may receive randomly assigned teams."
+},
+{
+  "id": 104,
+  "category": "Team Formation",
+  "question": "I started on May 15 or 16 but could not form a team. What happens now?",
+  "answer": "Candidates who could not form teams will be randomly assigned to one."
+},
+{
+  "id": 105,
+  "category": "Team Formation",
+  "question": "There was a typo in our email addresses during team formation. Can we fix it?",
+  "answer": "The administration verifies and corrects email mismatches before finalising teams."
+},
+{
+  "id": 106,
+  "category": "Team Formation",
+  "question": "I formed a team with only two members. Will it be considered?",
+  "answer": "Teams with fewer than four members will have additional members assigned."
+},
+{
+  "id": 107,
+  "category": "Team Formation",
+  "question": "What if a team member leaves or becomes ineligible during Phase 1?",
+  "answer": "The administration may assign a replacement member or allow the team to continue with fewer members if necessary."
+},
+{
+  "id": 108,
+  "category": "Team Formation",
+  "question": "Can I form a team with students from my own college?",
+  "answer": "No. Teams are expected to include members from different institutions to encourage networking."
+},
+{
+  "id": 109,
+  "category": "Team Formation",
+  "question": "Can I form a team with students from my IIT MBS cohort?",
+  "answer": "No. Students are encouraged to collaborate outside their existing cohort."
+},
+{
+  "id": 110,
+  "category": "Team Formation",
+  "question": "Can we change our team name after submission?",
+  "answer": "Yes. Team names may be changed, though frequent changes are discouraged."
+},
+{
+  "id": 111,
+  "category": "Team Formation",
+  "question": "What if multiple teams choose the same name?",
+  "answer": "Teams will be differentiated using suffixes such as Team X-1 and Team X-2."
+},
+{
+  "id": 112,
+  "category": "Team Formation",
+  "question": "What should I do if I face issues within my team?",
+  "answer": "Candidates should immediately report concerns to their assigned mentor or scholar."
+},
+{
+  "id": 113,
+  "category": "Team Formation",
+  "question": "How will I know who my mentor is?",
+  "answer": "Mentors are assigned based on the project allocated to the team."
+},
+{
+  "id": 114,
+  "category": "Team Formation",
+  "question": "When will I know my team details?",
+  "answer": "Team details are announced through the Announcements section on samagama.in."
+},
+{
+  "id": 115,
+  "category": "Team Formation",
+  "question": "I received a team list email but my name is not included. What should I do?",
+  "answer": "Team announcements are released in phases. Candidates should wait or contact support if necessary."
+},
+{
+  "id": 116,
+  "category": "Team Formation",
+  "question": "We selected Project X as our top priority but were assigned Project Y. Can we change it?",
+  "answer": "No. Project assignments are final and cannot be changed."
+},
+{
+  "id": 117,
+  "category": "Team Formation",
+  "question": "I just started the internship. Can I form my own team now?",
+  "answer": "No. Later cohorts receive randomly assigned teams."
+},
+{
+  "id": 118,
+  "category": "Team Formation",
+  "question": "When do team activities begin?",
+  "answer": "Team-based activities begin during Phase 2 of the internship."
+},
+{
+  "id": 119,
+  "category": "Team Formation",
+  "question": "Can I request a specific teammate after teams are assigned?",
+  "answer": "No. Team assignments are final and change requests are not entertained."
+},
+{
+  "id": 120,
+  "category": "Team Formation",
+  "question": "What happens if a team member is inactive or not contributing?",
+  "answer": "Inactive team members should be reported to mentors or scholars for administrative intervention."
+},
+{
+  "id": 121,
+  "category": "Team Formation",
+  "question": "Can a team continue if one member leaves permanently?",
+  "answer": "The administration decides whether to assign a replacement member or continue with the remaining members."
+},
+{
+  "id": 122,
+  "category": "Team Formation",
+  "question": "Will all teams work on the same project?",
+  "answer": "No. Different teams may be assigned different projects."
+},
+{
+  "id": 123,
+  "category": "Team Formation",
+  "question": "Can teams communicate independently outside official meetings?",
+  "answer": "Yes. Teams are encouraged to collaborate independently."
+},
+{
+  "id": 124,
+  "category": "Team Formation",
+  "question": "Will mentors interfere in internal task distribution?",
+  "answer": "Mentors may guide teams if collaboration or workload distribution becomes problematic."
+},
+{
+  "id": 125,
+  "category": "Team Formation",
+  "question": "Are solo projects allowed?",
+  "answer": "No. The internship project phase is team-based."
+},
+{
+  "id": 126,
+  "category": "Team Formation",
+  "question": "Can a team be disqualified because of one inactive member?",
+  "answer": "Evaluation depends on overall contribution and mentor assessment, but persistent inactivity can affect the team."
+}
+]
+
